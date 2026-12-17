@@ -1,12 +1,38 @@
 cff-version: 1.2.0
 message: "If you use this model or data, please cite the associated paper."
-title: "Dynamic techno-economic model of Australian eSAF production, 2025–2050"
+title: "eSAF_au: dynamic techno-economic model of Australian eSAF production, 2025–2050"
+abstract: >-
+  Code and data for an annual plant-gate cost model of electro-sustainable aviation fuel (eSAF)
+  from an alkaline-electrolysis, reverse-water-gas-shift and Fischer–Tropsch plant in Australia.
+  The model evaluates 81 combinations of electricity price, financing cost and equipment learning
+  in each year from 2025 to 2050, separates the within-year cost spread into local and global
+  effects, and calculates the electricity price discount that a project with a 10% cost of capital
+  needs to match one with 7%.
 authors:
-  - family-names: Jiang
-    given-names: Xueting
-    affiliation: CSIRO Environment
+  - family-names: "Jiang"
+    given-names: "Xueting"
+    affiliation: "CSIRO"
+  - family-names: "Okelo"
+    given-names: "Walter"
+    affiliation: "CSIRO"
+  - family-names: "Marcos Martinez"
+    given-names: "Raymundo"
+    affiliation: "CSIRO"
+  - family-names: "Gao"
+    given-names: "Lei"
+    affiliation: "CSIRO"
+  - family-names: "Mankad"
+    given-names: "Aditi"
+    affiliation: "CSIRO"
 type: software
 repository-code: "https://github.com/XuetingJ/eSAF_au"
+keywords:
+  - sustainable aviation fuel
+  - power-to-liquid
+  - Fischer–Tropsch synthesis
+  - techno-economic assessment
+  - experience curve
+  - CO2 utilization
 license: MIT
 version: 2.0.0
-date-released: 2026-12-17
+date-released: 2026-12-18

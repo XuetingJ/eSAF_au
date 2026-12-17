@@ -17,7 +17,7 @@ git clone https://github.com/XuetingJ/eSAF_au.git
 cd eSAF_au
 pip install -r requirements.txt
 python scripts/run_all.py                      # all results -> outputs/
-python scripts/make_figures.py                 # all figures -> figures/
+python scripts/make_figures.py                 # all figures (300 dpi PNG and vector PDF) -> figures/
 python verification/check_reported_values.py   # compares the model with the values printed in the paper
 python verification/independent_check.py       # recalculates the headline model without using src/
 ```

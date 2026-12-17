@@ -1,4 +1,4 @@
-"""Draw manuscript Figures 1-6 and Supplementary Figures S1-S3 from the model; writes PNG files to figures/."""
+"""Draw manuscript Figures 1-6 and Supplementary Figures S1-S3 from the model; writes PNG and vector PDF files to figures/."""
 import sys
 from pathlib import Path
 import numpy as np
@@ -16,7 +16,8 @@ BLUE, PALE, ORANGE, GREEN = "#0072B2", "#9ECAE1", "#E69F00", "#009E73"      # Ok
 BROWN, DKGREEN, GREY, INK = "#8A5A00", "#006B4F", "#444444", "#000000"      # darker shades for text
 UNIT = "A$ kg⁻¹"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.labelsize": 8, "legend.fontsize": 8, "legend.frameon": False,
-                     "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.linewidth": .8, "hatch.linewidth": .8, "savefig.dpi": 300})
+                     "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.linewidth": .8, "hatch.linewidth": .8, "savefig.dpi": 300,
+                     "pdf.fonttype": 42})                                   # TrueType fonts embedded in PDF output
 WIDTH = 6.26                                                                # text width of the manuscript, inches
 years = np.array(m.YEARS)
 by_year = {y: m.run(years=[y]) for y in m.YEARS}
@@ -25,7 +26,10 @@ central = {y: m.central(y) for y in m.YEARS}
 
 
 def save(fig, name):
-    fig.savefig(FIG / name); plt.close(fig)
+    """Write a 300 dpi PNG for the manuscript and a vector PDF (fonts embedded) for journal upload."""
+    fig.savefig(FIG / name)
+    fig.savefig((FIG / name).with_suffix(".pdf"))
+    plt.close(fig)
 
 
 def anchors(ax):
