@@ -1,0 +1,20 @@
+parameter,value,unit,source
+paired_wacc_a,0.10,fraction,project A (Section 2.5)
+paired_wacc_b,0.07,fraction,project B (Section 2.5)
+paired_discount,10,AUD2026/MWh,project A power discount (Section 2.5)
+iea_lhv_efficiency,0.63,fraction LHV,IEA Global Hydrogen Review 2025 Assumptions Annex p. 6 [30]
+stack_cost,24460.47,USD2024/MW,Cahyono et al. (2026) [8] Suppl. Table S5
+stack_life_years,10,years,Cahyono et al. (2026) [8] Suppl. Table S5
+stack_life_hours,50000,h,IEA Global Hydrogen Review 2025 Assumptions Annex p. 6 [30]
+stack_share_low,0.15,fraction of initial AEL capital,IEA commentary 15 October 2026 (SI ref. [14])
+stack_share_high,0.20,fraction of initial AEL capital,IEA commentary 15 October 2026 (SI ref. [14])
+co2_price_test_factor,1.25,multiplier,Section S8.5
+source_mfsp,6.43,USD2024/kg,Cahyono et al. (2026) [8] as cited in main Table 2
+source_total_investment,542.95,MUSD2024,Cahyono et al. (2026) [8] as cited in main Table 2
+source_gross_load,201.556,MW,Cahyono et al. (2026) [8] Fig. 8a
+source_electricity_price,71,USD2024/MWh,Cahyono et al. (2026) [8] as cited in main Table 2
+source_opex_fig10,154.31,MUSD2024/y,Cahyono et al. (2026) [8] Fig. 10
+source_electricity_share_of_opex,0.818,fraction,Cahyono et al. (2026) [8] Fig. 10
+source_capture_share_of_investment,0.271,fraction,Cahyono et al. (2026) [8] Fig. 9
+energy_allocation_esaf,30.639,MW,Cahyono et al. (2026) [8] Fig. 8b (eSAF energy flow)
+energy_allocation_total,62.632,MW,Cahyono et al. (2026) [8] Fig. 8b (all liquid products)
